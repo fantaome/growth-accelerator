@@ -1,0 +1,474 @@
+[
+  {
+    "index": 1,
+    "group": "面试求职篇",
+    "title": "岗位方向判断表",
+    "file": "01_面试求职篇_01_岗位方向判断表.xlsx",
+    "rows": 8,
+    "cols": 6
+  },
+  {
+    "index": 2,
+    "group": "面试求职篇",
+    "title": "JD拆解比对表",
+    "file": "01_面试求职篇_02_JD拆解比对表.xlsx",
+    "rows": 9,
+    "cols": 6
+  },
+  {
+    "index": 3,
+    "group": "面试求职篇",
+    "title": "简历经历改写表",
+    "file": "01_面试求职篇_03_简历经历改写表.xlsx",
+    "rows": 8,
+    "cols": 6
+  },
+  {
+    "index": 4,
+    "group": "面试求职篇",
+    "title": "求职记录表",
+    "file": "01_面试求职篇_04_求职记录表.xlsx",
+    "rows": 12,
+    "cols": 9
+  },
+  {
+    "index": 5,
+    "group": "面试求职篇",
+    "title": "面试准备表",
+    "file": "01_面试求职篇_05_面试准备表.xlsx",
+    "rows": 7,
+    "cols": 6
+  },
+  {
+    "index": 6,
+    "group": "面试求职篇",
+    "title": "面试复盘表",
+    "file": "01_面试求职篇_06_面试复盘表.xlsx",
+    "rows": 10,
+    "cols": 7
+  },
+  {
+    "index": 7,
+    "group": "面试求职篇",
+    "title": "Offer决策评分表",
+    "file": "01_面试求职篇_07_Offer决策评分表.xlsx",
+    "rows": 8,
+    "cols": 9
+  },
+  {
+    "index": 8,
+    "group": "面试求职篇",
+    "title": "谈薪准备清单",
+    "file": "01_面试求职篇_08_谈薪准备清单.xlsx",
+    "rows": 8,
+    "cols": 3
+  },
+  {
+    "index": 9,
+    "group": "面试求职篇",
+    "title": "30天找工作行动表",
+    "file": "01_面试求职篇_09_30天找工作行动表.xlsx",
+    "rows": 11,
+    "cols": 4
+  },
+  {
+    "index": 10,
+    "group": "面试求职篇",
+    "title": "求职故障诊断表",
+    "file": "01_面试求职篇_10_求职故障诊断表.xlsx",
+    "rows": 7,
+    "cols": 4
+  },
+  {
+    "index": 11,
+    "group": "入职landing篇",
+    "title": "入职计划表",
+    "file": "02_入职landing篇_01_入职计划表.xlsx",
+    "rows": 9,
+    "cols": 6
+  },
+  {
+    "index": 12,
+    "group": "入职landing篇",
+    "title": "第1周信息地图表",
+    "file": "02_入职landing篇_02_第1周信息地图表.xlsx",
+    "rows": 10,
+    "cols": 5
+  },
+  {
+    "index": 13,
+    "group": "入职landing篇",
+    "title": "日报模板",
+    "file": "02_入职landing篇_03_日报模板.xlsx",
+    "rows": 11,
+    "cols": 6
+  },
+  {
+    "index": 14,
+    "group": "入职landing篇",
+    "title": "周报模板",
+    "file": "02_入职landing篇_04_周报模板.xlsx",
+    "rows": 8,
+    "cols": 6
+  },
+  {
+    "index": 15,
+    "group": "入职landing篇",
+    "title": "任务管理表",
+    "file": "02_入职landing篇_05_任务管理表.xlsx",
+    "rows": 12,
+    "cols": 7
+  },
+  {
+    "index": 16,
+    "group": "入职landing篇",
+    "title": "1v1沟通准备表",
+    "file": "02_入职landing篇_06_1v1沟通准备表.xlsx",
+    "rows": 9,
+    "cols": 6
+  },
+  {
+    "index": 17,
+    "group": "入职landing篇",
+    "title": "会议存在感记录表",
+    "file": "02_入职landing篇_07_会议存在感记录表.xlsx",
+    "rows": 9,
+    "cols": 6
+  },
+  {
+    "index": 18,
+    "group": "入职landing篇",
+    "title": "学习分享准备表",
+    "file": "02_入职landing篇_08_学习分享准备表.xlsx",
+    "rows": 7,
+    "cols": 6
+  },
+  {
+    "index": 19,
+    "group": "入职landing篇",
+    "title": "向上汇报准备表",
+    "file": "02_入职landing篇_09_向上汇报准备表.xlsx",
+    "rows": 9,
+    "cols": 5
+  },
+  {
+    "index": 20,
+    "group": "入职landing篇",
+    "title": "试用期复盘表",
+    "file": "02_入职landing篇_10_试用期复盘表.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 21,
+    "group": "入职landing篇",
+    "title": "转正答辩PPT大纲",
+    "file": "02_入职landing篇_11_转正答辩PPT大纲.xlsx",
+    "rows": 7,
+    "cols": 4
+  },
+  {
+    "index": 22,
+    "group": "入职landing篇",
+    "title": "90天landing重点动作表",
+    "file": "02_入职landing篇_12_90天landing重点动作表.xlsx",
+    "rows": 9,
+    "cols": 4
+  },
+  {
+    "index": 23,
+    "group": "职场逻辑篇",
+    "title": "职场认知自查清单",
+    "file": "03_职场逻辑篇_01_职场认知自查清单.xlsx",
+    "rows": 11,
+    "cols": 3
+  },
+  {
+    "index": 24,
+    "group": "职场逻辑篇",
+    "title": "价值创造拆解表",
+    "file": "03_职场逻辑篇_02_价值创造拆解表.xlsx",
+    "rows": 10,
+    "cols": 5
+  },
+  {
+    "index": 25,
+    "group": "职场逻辑篇",
+    "title": "工作沟通检查表",
+    "file": "03_职场逻辑篇_03_工作沟通检查表.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 26,
+    "group": "职场逻辑篇",
+    "title": "汇报准备表",
+    "file": "03_职场逻辑篇_04_汇报准备表.xlsx",
+    "rows": 10,
+    "cols": 5
+  },
+  {
+    "index": 27,
+    "group": "职场逻辑篇",
+    "title": "1v1面谈准备表",
+    "file": "03_职场逻辑篇_05_1v1面谈准备表.xlsx",
+    "rows": 8,
+    "cols": 6
+  },
+  {
+    "index": 28,
+    "group": "职场逻辑篇",
+    "title": "会议产出记录表",
+    "file": "03_职场逻辑篇_06_会议产出记录表.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 29,
+    "group": "职场逻辑篇",
+    "title": "绩效复盘框架",
+    "file": "03_职场逻辑篇_07_绩效复盘框架.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 30,
+    "group": "职场逻辑篇",
+    "title": "升职加薪证据表",
+    "file": "03_职场逻辑篇_08_升职加薪证据表.xlsx",
+    "rows": 9,
+    "cols": 5
+  },
+  {
+    "index": 31,
+    "group": "职场逻辑篇",
+    "title": "跳槽决策判断表",
+    "file": "03_职场逻辑篇_09_跳槽决策判断表.xlsx",
+    "rows": 10,
+    "cols": 5
+  },
+  {
+    "index": 32,
+    "group": "工作效能篇",
+    "title": "个人方法库框架",
+    "file": "04_工作效能篇_01_个人方法库框架.xlsx",
+    "rows": 11,
+    "cols": 6
+  },
+  {
+    "index": 33,
+    "group": "工作效能篇",
+    "title": "任务拆解表",
+    "file": "04_工作效能篇_02_任务拆解表.xlsx",
+    "rows": 10,
+    "cols": 7
+  },
+  {
+    "index": 34,
+    "group": "工作效能篇",
+    "title": "每日关键产出表",
+    "file": "04_工作效能篇_03_每日关键产出表.xlsx",
+    "rows": 11,
+    "cols": 6
+  },
+  {
+    "index": 35,
+    "group": "工作效能篇",
+    "title": "学习内化记录表",
+    "file": "04_工作效能篇_04_学习内化记录表.xlsx",
+    "rows": 9,
+    "cols": 6
+  },
+  {
+    "index": 36,
+    "group": "工作效能篇",
+    "title": "沟通对齐检查表",
+    "file": "04_工作效能篇_05_沟通对齐检查表.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 37,
+    "group": "工作效能篇",
+    "title": "问题解决结构表",
+    "file": "04_工作效能篇_06_问题解决结构表.xlsx",
+    "rows": 9,
+    "cols": 6
+  },
+  {
+    "index": 38,
+    "group": "工作效能篇",
+    "title": "会议管理表",
+    "file": "04_工作效能篇_07_会议管理表.xlsx",
+    "rows": 9,
+    "cols": 6
+  },
+  {
+    "index": 39,
+    "group": "工作效能篇",
+    "title": "经验沉淀表",
+    "file": "04_工作效能篇_08_经验沉淀表.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 40,
+    "group": "工作效能篇",
+    "title": "方法库周维护表",
+    "file": "04_工作效能篇_09_方法库周维护表.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 41,
+    "group": "工作SOP篇",
+    "title": "任务接收SOP",
+    "file": "05_工作SOP篇_01_任务接收SOP.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 42,
+    "group": "工作SOP篇",
+    "title": "任务推进SOP",
+    "file": "05_工作SOP篇_02_任务推进SOP.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 43,
+    "group": "工作SOP篇",
+    "title": "汇报SOP",
+    "file": "05_工作SOP篇_03_汇报SOP.xlsx",
+    "rows": 10,
+    "cols": 5
+  },
+  {
+    "index": 44,
+    "group": "工作SOP篇",
+    "title": "会议SOP",
+    "file": "05_工作SOP篇_04_会议SOP.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 45,
+    "group": "工作SOP篇",
+    "title": "日报SOP",
+    "file": "05_工作SOP篇_05_日报SOP.xlsx",
+    "rows": 11,
+    "cols": 5
+  },
+  {
+    "index": 46,
+    "group": "工作SOP篇",
+    "title": "周报SOP",
+    "file": "05_工作SOP篇_06_周报SOP.xlsx",
+    "rows": 9,
+    "cols": 5
+  },
+  {
+    "index": 47,
+    "group": "工作SOP篇",
+    "title": "复盘SOP",
+    "file": "05_工作SOP篇_07_复盘SOP.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 48,
+    "group": "工作SOP篇",
+    "title": "沟通协作SOP",
+    "file": "05_工作SOP篇_08_沟通协作SOP.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 49,
+    "group": "工作SOP篇",
+    "title": "岗位SOP体系表",
+    "file": "05_工作SOP篇_09_岗位SOP体系表.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 50,
+    "group": "工作SOP篇",
+    "title": "SOP月度清理表",
+    "file": "05_工作SOP篇_10_SOP月度清理表.xlsx",
+    "rows": 9,
+    "cols": 5
+  },
+  {
+    "index": 51,
+    "group": "向上管理篇",
+    "title": "1v1准备清单",
+    "file": "06_向上管理篇_01_1v1准备清单.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 52,
+    "group": "向上管理篇",
+    "title": "汇报结构模板",
+    "file": "06_向上管理篇_02_汇报结构模板.xlsx",
+    "rows": 10,
+    "cols": 5
+  },
+  {
+    "index": 53,
+    "group": "向上管理篇",
+    "title": "向上沟通话术框架",
+    "file": "06_向上管理篇_03_向上沟通话术框架.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 54,
+    "group": "向上管理篇",
+    "title": "信任账户记录表",
+    "file": "06_向上管理篇_04_信任账户记录表.xlsx",
+    "rows": 10,
+    "cols": 5
+  },
+  {
+    "index": 55,
+    "group": "向上管理篇",
+    "title": "资源争取准备表",
+    "file": "06_向上管理篇_05_资源争取准备表.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 56,
+    "group": "向上管理篇",
+    "title": "分歧处理记录表",
+    "file": "06_向上管理篇_06_分歧处理记录表.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 57,
+    "group": "向上管理篇",
+    "title": "leader风格观察表",
+    "file": "06_向上管理篇_07_leader风格观察表.xlsx",
+    "rows": 10,
+    "cols": 5
+  },
+  {
+    "index": 58,
+    "group": "向上管理篇",
+    "title": "推荐人素材表",
+    "file": "06_向上管理篇_08_推荐人素材表.xlsx",
+    "rows": 10,
+    "cols": 6
+  },
+  {
+    "index": 59,
+    "group": "向上管理篇",
+    "title": "向上管理月度复盘表",
+    "file": "06_向上管理篇_09_向上管理月度复盘表.xlsx",
+    "rows": 10,
+    "cols": 5
+  }
+]
